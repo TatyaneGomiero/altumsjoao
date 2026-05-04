@@ -544,6 +544,37 @@
     .loc-addr svg { width: 14px; height: 14px; color: var(--gold); flex-shrink: 0; }
 
     /* ======================================
+       FAQ
+    ====================================== */
+    #faq { background: var(--cream); }
+    .faq-head { text-align: center; margin-bottom: 72px; }
+    .faq-head .title { margin-bottom: 14px; }
+    .faq-head p { color: var(--mid); font-size: 16px; max-width: 560px; margin: 0 auto; }
+
+    .faq-wrap { max-width: 800px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid var(--beige-dk); }
+    .faq-q {
+      width: 100%; text-align: left; padding: 24px 0;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+      font-size: 16px; font-weight: 500; color: var(--charcoal);
+      cursor: pointer; transition: color var(--t-fast);
+      font-family: var(--ff-ui); background: none; border: none;
+    }
+    .faq-q:hover { color: var(--gold); }
+    .faq-q svg { flex-shrink: 0; color: var(--gold); transition: transform var(--t-fast); width: 20px; height: 20px; }
+    .faq-item.open .faq-q { color: var(--gold); }
+    .faq-item.open .faq-q svg { transform: rotate(45deg); }
+    .faq-a {
+      max-height: 0; overflow: hidden;
+      transition: max-height .45s ease, padding .3s ease;
+      font-size: 15px; color: var(--mid); line-height: 1.85;
+    }
+    .faq-item.open .faq-a { max-height: 320px; padding-bottom: 26px; }
+
+    /* ======================================
+       CONTATO
+    ====================================== */
+    /* ======================================
        GESTORES NP-i
     ====================================== */
 <div class="equipe-head">
@@ -644,37 +675,7 @@
     <!-- FIM DO GESTOR 4 -->
 
 </div>
-    /* ======================================
-       FAQ
-    ====================================== */
-    #faq { background: var(--cream); }
-    .faq-head { text-align: center; margin-bottom: 72px; }
-    .faq-head .title { margin-bottom: 14px; }
-    .faq-head p { color: var(--mid); font-size: 16px; max-width: 560px; margin: 0 auto; }
-
-    .faq-wrap { max-width: 800px; margin: 0 auto; }
-    .faq-item { border-bottom: 1px solid var(--beige-dk); }
-    .faq-q {
-      width: 100%; text-align: left; padding: 24px 0;
-      display: flex; justify-content: space-between; align-items: center; gap: 20px;
-      font-size: 16px; font-weight: 500; color: var(--charcoal);
-      cursor: pointer; transition: color var(--t-fast);
-      font-family: var(--ff-ui); background: none; border: none;
-    }
-    .faq-q:hover { color: var(--gold); }
-    .faq-q svg { flex-shrink: 0; color: var(--gold); transition: transform var(--t-fast); width: 20px; height: 20px; }
-    .faq-item.open .faq-q { color: var(--gold); }
-    .faq-item.open .faq-q svg { transform: rotate(45deg); }
-    .faq-a {
-      max-height: 0; overflow: hidden;
-      transition: max-height .45s ease, padding .3s ease;
-      font-size: 15px; color: var(--mid); line-height: 1.85;
-    }
-    .faq-item.open .faq-a { max-height: 320px; padding-bottom: 26px; }
-
-    /* ======================================
-       CONTATO
-    ====================================== */
+    
     #contato { background: var(--charcoal); }
     .contato-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; align-items: start; }
     .contato-left .title { color: var(--white); margin-bottom: 16px; }
